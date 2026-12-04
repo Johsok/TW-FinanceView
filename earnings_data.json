@@ -18576,7 +18576,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 21.95,
-        "gap": "12/3_-3%",
+        "gap": "12/1_-6% 12/3_-3%",
         "gross_margin": 32.77
     },
     {
@@ -18616,7 +18616,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 36.6,
-        "gap": "12/2_4% 12/4_4%",
+        "gap": "12/2_4%",
         "gross_margin": 8.17
     },
     {
@@ -18636,7 +18636,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 2635.0,
-        "gap": "12/2_8% 12/4_5%",
+        "gap": "12/1_5% 12/2_8%",
         "gross_margin": 57.26
     },
     {
@@ -18816,7 +18816,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 78.2,
-        "gap": "12/2_5%",
+        "gap": "12/1_3% 12/2_5%",
         "gross_margin": 40.88
     },
     {
@@ -18896,7 +18896,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 3.91,
-        "gap": "-",
+        "gap": "12/1_8%",
         "gross_margin": 9.18
     },
     {
@@ -18936,7 +18936,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 97.4,
-        "gap": "12/2_3% 12/4_10%",
+        "gap": "12/2_3%",
         "gross_margin": 28.2
     },
     {
@@ -18956,7 +18956,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 234.5,
-        "gap": "12/2_7% 12/3_2% 12/4_2%",
+        "gap": "12/1_2% 12/2_7% 12/3_2%",
         "gross_margin": 45.29
     },
     {
@@ -18996,7 +18996,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 9.28,
-        "gap": "12/2_3% 12/3_3% 12/4_6%",
+        "gap": "12/2_3% 12/3_3%",
         "gross_margin": 7.14
     },
     {
@@ -19036,7 +19036,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 71.8,
-        "gap": "12/2_3% 12/4_2%",
+        "gap": "12/2_3%",
         "gross_margin": 70.49
     },
     {
@@ -19056,7 +19056,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 1200.0,
-        "gap": "12/2_4% 12/3_3% 12/4_5%",
+        "gap": "12/2_4% 12/3_3%",
         "gross_margin": 34.08
     },
     {
@@ -19096,7 +19096,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 22.5,
-        "gap": "12/4_2%",
+        "gap": "-",
         "gross_margin": 32.38
     },
     {
@@ -19176,7 +19176,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 35.9,
-        "gap": "12/2_10% 12/3_-6%",
+        "gap": "12/1_10% 12/2_10% 12/3_-6%",
         "gross_margin": 22.15
     },
     {
@@ -19196,7 +19196,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 32.9,
-        "gap": "12/2_-8% 12/4_-9%",
+        "gap": "12/1_-9% 12/2_-8%",
         "gross_margin": 48.04
     },
     {
@@ -19236,7 +19236,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 3375.0,
-        "gap": "12/2_2%",
+        "gap": "12/1_3% 12/2_2%",
         "gross_margin": 56.93
     },
     {
@@ -19256,7 +19256,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 57.6,
-        "gap": "12/3_3% 12/4_10%",
+        "gap": "12/1_2% 12/3_3%",
         "gross_margin": 23.39
     },
     {
@@ -19356,7 +19356,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 21.9,
-        "gap": "12/2_-5% 12/3_-3%",
+        "gap": "12/1_3% 12/2_-5% 12/3_-3%",
         "gross_margin": 14.79
     },
     {
@@ -19376,7 +19376,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 1200.0,
-        "gap": "12/2_4% 12/3_3% 12/4_5%",
+        "gap": "12/2_4% 12/3_3%",
         "gross_margin": 34.08
     },
     {
@@ -19496,7 +19496,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 1670.0,
-        "gap": "12/2_9% 12/4_3%",
+        "gap": "12/1_10% 12/2_9%",
         "gross_margin": 58.56
     },
     {
@@ -19536,7 +19536,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 68.4,
-        "gap": "12/2_3% 12/4_2%",
+        "gap": "12/2_3%",
         "gross_margin": 17.0
     },
     {
@@ -19656,7 +19656,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 217.0,
-        "gap": "12/2_6%",
+        "gap": "12/1_7% 12/2_6%",
         "gross_margin": 21.33
     },
     {
@@ -19736,7 +19736,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 16.5,
-        "gap": "12/4_3%",
+        "gap": "-",
         "gross_margin": 76.79
     },
     {
@@ -20136,7 +20136,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 16.7,
-        "gap": "12/4_-3%",
+        "gap": "12/1_-4%",
         "gross_margin": 19.04
     },
     {
@@ -20176,7 +20176,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 30.3,
-        "gap": "-",
+        "gap": "12/1_3%",
         "gross_margin": 15.17
     },
     {
@@ -20256,7 +20256,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 1640.0,
-        "gap": "12/2_6% 12/4_3%",
+        "gap": "12/1_3% 12/2_6%",
         "gross_margin": 44.83
     },
     {
@@ -20376,7 +20376,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 384.0,
-        "gap": "12/2_4% 12/4_3%",
+        "gap": "12/2_4%",
         "gross_margin": 41.0
     },
     {
@@ -20576,7 +20576,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 814.0,
-        "gap": "12/2_4%",
+        "gap": "12/1_4% 12/2_4%",
         "gross_margin": 47.91
     },
     {
@@ -20616,7 +20616,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 303.0,
-        "gap": "12/2_5%",
+        "gap": "12/1_3% 12/2_5%",
         "gross_margin": 10.65
     },
     {
@@ -20716,7 +20716,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 67.1,
-        "gap": "-",
+        "gap": "12/1_-3%",
         "gross_margin": 27.77
     },
     {
@@ -20736,7 +20736,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 179.0,
-        "gap": "12/2_6%",
+        "gap": "12/1_9% 12/2_6%",
         "gross_margin": 22.54
     },
     {
@@ -20756,7 +20756,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 24.1,
-        "gap": "12/4_-2%",
+        "gap": "-",
         "gross_margin": 18.75
     },
     {
@@ -20905,8 +20905,8 @@
         "yf_symbol": "9924.TW",
         "name": "福興",
         "time": "盤後",
-        "market_cap": "55.33億",
-        "pe": 11.84,
+        "market_cap": "55.18億",
+        "pe": 11.77,
         "pb": 0.78,
         "eps_est": "-",
         "eps_reported": "-",
@@ -20915,7 +20915,7 @@
         "eps_last_y": 0.94,
         "qoq": "-",
         "yoy": "-",
-        "price": 36.7,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 19.3
     },
@@ -20925,9 +20925,9 @@
         "yf_symbol": "1726.TW",
         "name": "永記",
         "time": "盤後",
-        "market_cap": "120.69億",
-        "pe": 12.27,
-        "pb": 1.12,
+        "market_cap": "120.20億",
+        "pe": 12.22,
+        "pb": 1.11,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -20935,7 +20935,7 @@
         "eps_last_y": 1.22,
         "qoq": "-",
         "yoy": "-",
-        "price": 74.5,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 23.0
     },
@@ -20945,9 +20945,9 @@
         "yf_symbol": "2465.TW",
         "name": "麗臺",
         "time": "盤後",
-        "market_cap": "139.29億",
-        "pe": 18.16,
-        "pb": 7.2,
+        "market_cap": "129.93億",
+        "pe": 16.94,
+        "pb": 6.72,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -20955,9 +20955,29 @@
         "eps_last_y": 0.34,
         "qoq": "-",
         "yoy": "-",
-        "price": 134.0,
-        "gap": "12/2_4%",
+        "price": NaN,
+        "gap": "12/1_3% 12/2_4%",
         "gross_margin": 16.92
+    },
+    {
+        "date": "2026-12-11",
+        "symbol": "6928",
+        "yf_symbol": "6928.TW",
+        "name": "攸泰科技",
+        "time": "盤後",
+        "market_cap": "36.51億",
+        "pe": "-",
+        "pb": 1.85,
+        "eps_est": "-",
+        "eps_reported": "-",
+        "surprise_pct": "-",
+        "eps_last_q": -0.5,
+        "eps_last_y": -0.63,
+        "qoq": "-",
+        "yoy": "-",
+        "price": NaN,
+        "gap": "-",
+        "gross_margin": 25.43
     },
     {
         "date": "2026-12-15",
@@ -20965,9 +20985,9 @@
         "yf_symbol": "1595.TWO",
         "name": "川寶",
         "time": "盤後",
-        "market_cap": "34.81億",
+        "market_cap": "33.94億",
         "pe": "-",
-        "pb": 1.18,
+        "pb": 1.2,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -20975,7 +20995,7 @@
         "eps_last_y": -0.14,
         "qoq": "-",
         "yoy": "-",
-        "price": 60.3,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 22.52
     },
@@ -20985,9 +21005,9 @@
         "yf_symbol": "8299.TWO",
         "name": "群聯",
         "time": "盤後",
-        "market_cap": "4026.71億",
-        "pe": 5.77,
-        "pb": 3.4,
+        "market_cap": "3862.13億",
+        "pe": 5.53,
+        "pb": 3.26,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -20995,7 +21015,7 @@
         "eps_last_y": 22.08,
         "qoq": "-",
         "yoy": "-",
-        "price": 1835.0,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 59.85
     },
@@ -21005,9 +21025,9 @@
         "yf_symbol": "1233.TW",
         "name": "天仁",
         "time": "盤後",
-        "market_cap": "25.31億",
-        "pe": 27.67,
-        "pb": 1.76,
+        "market_cap": "25.13億",
+        "pe": 27.21,
+        "pb": 1.75,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -21015,9 +21035,49 @@
         "eps_last_y": 0.2,
         "qoq": "-",
         "yoy": "-",
-        "price": 27.95,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 61.08
+    },
+    {
+        "date": "2026-12-15",
+        "symbol": "6683",
+        "yf_symbol": "6683.TWO",
+        "name": "雍智科技",
+        "time": "盤後",
+        "market_cap": "224.28億",
+        "pe": 32.33,
+        "pb": 6.68,
+        "eps_est": "-",
+        "eps_reported": "-",
+        "surprise_pct": "-",
+        "eps_last_q": 5.91,
+        "eps_last_y": 5.34,
+        "qoq": "-",
+        "yoy": "-",
+        "price": NaN,
+        "gap": "-",
+        "gross_margin": 47.91
+    },
+    {
+        "date": "2026-12-15",
+        "symbol": "4735",
+        "yf_symbol": "4735.TWO",
+        "name": "豪展",
+        "time": "盤後",
+        "market_cap": "12.24億",
+        "pe": 6.01,
+        "pb": 1.13,
+        "eps_est": "-",
+        "eps_reported": "-",
+        "surprise_pct": "-",
+        "eps_last_q": 0.21,
+        "eps_last_y": 0.73,
+        "qoq": "-",
+        "yoy": "-",
+        "price": NaN,
+        "gap": "-",
+        "gross_margin": 29.78
     },
     {
         "date": "2026-12-16",
@@ -21025,9 +21085,9 @@
         "yf_symbol": "1590.TW",
         "name": "亞德客-KY",
         "time": "盤後",
-        "market_cap": "1940.00億",
-        "pe": 17.4,
-        "pb": 3.34,
+        "market_cap": "1954.00億",
+        "pe": 17.52,
+        "pb": 3.37,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -21035,7 +21095,7 @@
         "eps_last_y": 11.64,
         "qoq": "-",
         "yoy": "-",
-        "price": 970.0,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 49.36
     },
@@ -21045,9 +21105,9 @@
         "yf_symbol": "6285.TW",
         "name": "啟碁",
         "time": "盤後",
-        "market_cap": "1065.88億",
-        "pe": 18.44,
-        "pb": 2.75,
+        "market_cap": "1000.62億",
+        "pe": 16.25,
+        "pb": 2.58,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -21055,7 +21115,7 @@
         "eps_last_y": 2.06,
         "qoq": "-",
         "yoy": "-",
-        "price": 220.5,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 12.23
     },
@@ -21065,9 +21125,9 @@
         "yf_symbol": "5450.TWO",
         "name": "南良",
         "time": "盤後",
-        "market_cap": "15.91億",
-        "pe": 20.63,
-        "pb": 0.88,
+        "market_cap": "15.73億",
+        "pe": 20.08,
+        "pb": 0.87,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -21075,7 +21135,7 @@
         "eps_last_y": 0.18,
         "qoq": "-",
         "yoy": "-",
-        "price": 13.0,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 27.09
     },
@@ -21085,9 +21145,9 @@
         "yf_symbol": "5706.TW",
         "name": "鳳凰",
         "time": "盤後",
-        "market_cap": "32.46億",
-        "pe": 10.53,
-        "pb": 1.78,
+        "market_cap": "32.50億",
+        "pe": 10.54,
+        "pb": 1.79,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -21095,7 +21155,7 @@
         "eps_last_y": 0.7,
         "qoq": "-",
         "yoy": "-",
-        "price": 38.75,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 13.38
     },
@@ -21105,9 +21165,9 @@
         "yf_symbol": "6785.TWO",
         "name": "昱展新藥",
         "time": "盤後",
-        "market_cap": "46.09億",
+        "market_cap": "48.30億",
         "pe": "-",
-        "pb": 1.92,
+        "pb": 2.04,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -21115,7 +21175,7 @@
         "eps_last_y": -0.38,
         "qoq": "-",
         "yoy": "-",
-        "price": 69.0,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 88.4
     },
@@ -21125,9 +21185,9 @@
         "yf_symbol": "1341.TW",
         "name": "富林-KY",
         "time": "盤後",
-        "market_cap": "33.14億",
-        "pe": 12.72,
-        "pb": 2.56,
+        "market_cap": "33.40億",
+        "pe": 12.87,
+        "pb": 2.58,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -21135,7 +21195,7 @@
         "eps_last_y": 1.39,
         "qoq": "-",
         "yoy": "-",
-        "price": 62.7,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 18.29
     },
@@ -21145,9 +21205,9 @@
         "yf_symbol": "3444.TWO",
         "name": "利機",
         "time": "盤後",
-        "market_cap": "28.57億",
-        "pe": 27.37,
-        "pb": 2.59,
+        "market_cap": "28.03億",
+        "pe": 25.85,
+        "pb": 2.54,
         "eps_est": "-",
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -21155,9 +21215,49 @@
         "eps_last_y": 0.51,
         "qoq": "-",
         "yoy": "-",
-        "price": 63.5,
+        "price": NaN,
         "gap": "-",
         "gross_margin": 27.71
+    },
+    {
+        "date": "2026-12-17",
+        "symbol": "3515",
+        "yf_symbol": "3515.TW",
+        "name": "華擎",
+        "time": "盤後",
+        "market_cap": "221.10億",
+        "pe": 10.19,
+        "pb": 1.77,
+        "eps_est": "-",
+        "eps_reported": "-",
+        "surprise_pct": "-",
+        "eps_last_q": 6.54,
+        "eps_last_y": 4.03,
+        "qoq": "-",
+        "yoy": "-",
+        "price": NaN,
+        "gap": "-",
+        "gross_margin": 20.45
+    },
+    {
+        "date": "2026-12-17",
+        "symbol": "6215",
+        "yf_symbol": "6215.TW",
+        "name": "和椿",
+        "time": "盤後",
+        "market_cap": "61.72億",
+        "pe": 19.32,
+        "pb": 3.43,
+        "eps_est": "-",
+        "eps_reported": "-",
+        "surprise_pct": "-",
+        "eps_last_q": 1.14,
+        "eps_last_y": 0.81,
+        "qoq": "-",
+        "yoy": "-",
+        "price": NaN,
+        "gap": "-",
+        "gross_margin": 22.73
     },
     {
         "date": "2026-12-18",
