@@ -22236,7 +22236,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": NaN,
-        "gap": "12/17_2% 12/21_2%",
+        "gap": "12/21_2%",
         "gross_margin": 16.45
     },
     {
@@ -22258,5 +22258,45 @@
         "price": NaN,
         "gap": "-",
         "gross_margin": 27.08
+    },
+    {
+        "date": "2027-01-06",
+        "symbol": "1590",
+        "yf_symbol": "1590.TW",
+        "name": "亞德客-KY",
+        "time": "盤後",
+        "market_cap": "2070.00億",
+        "pe": 18.57,
+        "pb": 3.57,
+        "eps_est": "-",
+        "eps_reported": "-",
+        "surprise_pct": "-",
+        "eps_last_q": 14.23,
+        "eps_last_y": 11.64,
+        "qoq": "-",
+        "yoy": "-",
+        "price": 1035.0,
+        "gap": "-",
+        "gross_margin": 49.36
+    },
+    {
+        "date": "2027-01-07",
+        "symbol": "1590",
+        "yf_symbol": "1590.TW",
+        "name": "亞德客-KY",
+        "time": "盤中",
+        "market_cap": "2070.00億",
+        "pe": 18.57,
+        "pb": 3.57,
+        "eps_est": "-",
+        "eps_reported": "-",
+        "surprise_pct": "-",
+        "eps_last_q": 14.23,
+        "eps_last_y": 11.64,
+        "qoq": "-",
+        "yoy": "-",
+        "price": 1035.0,
+        "gap": "-",
+        "gross_margin": 49.36
     }
 ]
