@@ -22118,5 +22118,25 @@
         "price": 1030.0,
         "gap": "-",
         "gross_margin": 49.36
+    },
+    {
+        "date": "2027-01-14",
+        "symbol": "2330",
+        "yf_symbol": "2330.TW",
+        "name": "台積電",
+        "time": "盤後",
+        "market_cap": "54.98兆",
+        "pe": 21.75,
+        "pb": 7.86,
+        "eps_est": 33.14,
+        "eps_reported": "-",
+        "surprise_pct": "-",
+        "eps_last_q": 29.43,
+        "eps_last_y": 19.5,
+        "qoq": 12.6,
+        "yoy": 69.9,
+        "price": 2120.0,
+        "gap": "-",
+        "gross_margin": 66.41
     }
 ]
