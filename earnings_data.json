@@ -18936,7 +18936,7 @@
         "qoq": "-",
         "yoy": "-",
         "price": 10.15,
-        "gap": "12/24_7%",
+        "gap": "-",
         "gross_margin": -2.98
     },
     {
@@ -19665,9 +19665,9 @@
         "yf_symbol": "2408.TW",
         "name": "南亞科",
         "time": "盤後",
-        "market_cap": "9919.34億",
-        "pe": 5.66,
-        "pb": 2.42,
+        "market_cap": "9781.33億",
+        "pe": 5.58,
+        "pb": 2.38,
         "eps_est": 27.06,
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -19675,7 +19675,7 @@
         "eps_last_y": 3.58,
         "qoq": 6.5,
         "yoy": 655.9,
-        "price": 287.5,
+        "price": 283.5,
         "gap": "-",
         "gross_margin": 85.67
     },
@@ -19685,9 +19685,9 @@
         "yf_symbol": "2330.TW",
         "name": "台積電",
         "time": "盤後",
-        "market_cap": "55.50兆",
-        "pe": 21.96,
-        "pb": 7.93,
+        "market_cap": "56.40兆",
+        "pe": 22.31,
+        "pb": 8.06,
         "eps_est": 33.14,
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -19695,7 +19695,7 @@
         "eps_last_y": 19.5,
         "qoq": 12.6,
         "yoy": 69.9,
-        "price": 2140.0,
+        "price": 2175.0,
         "gap": "-",
         "gross_margin": 66.41
     }
