@@ -18695,9 +18695,9 @@
         "eps_last_y": 3.58,
         "qoq": 6.5,
         "yoy": 655.9,
-        "price": NaN,
+        "price": 272.5,
         "gap": "-",
-        "gross_margin": 85.67
+        "gross_margin": 77.26
     },
     {
         "date": "2027-01-14",
@@ -18705,9 +18705,9 @@
         "yf_symbol": "2330.TW",
         "name": "台積電",
         "time": "盤後",
-        "market_cap": "56.40兆",
-        "pe": 22.31,
-        "pb": 8.06,
+        "market_cap": "55.75兆",
+        "pe": 22.06,
+        "pb": 7.97,
         "eps_est": 33.14,
         "eps_reported": "-",
         "surprise_pct": "-",
@@ -18715,8 +18715,8 @@
         "eps_last_y": 19.5,
         "qoq": 12.6,
         "yoy": 69.9,
-        "price": 2175.0,
+        "price": 2150.0,
         "gap": "-",
-        "gross_margin": 66.41
+        "gross_margin": 65.85
     }
 ]
