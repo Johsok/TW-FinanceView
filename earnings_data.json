@@ -17557,7 +17557,7 @@
         "yoy": 655.9,
         "price": 272.5,
         "gap": "-",
-        "gross_margin": 77.26
+        "gross_margin": 85.67
     },
     {
         "date": "2027-01-14",
@@ -17577,6 +17577,6 @@
         "yoy": 69.9,
         "price": 2150.0,
         "gap": "-",
-        "gross_margin": 65.85
+        "gross_margin": 66.41
     }
 ]
